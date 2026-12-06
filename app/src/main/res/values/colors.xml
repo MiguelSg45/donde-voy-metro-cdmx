@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Rosa institucional: contraste 5.87:1 con texto blanco (WCAG AA exige 4.5:1) -->
+    <color name="rosa_metro">#C2185B</color>
+    <color name="rosa_metro_oscuro">#880E4F</color>
+    <color name="naranja_acento">#FB8C00</color>
+    <color name="panel_semitransparente">#E6FFFFFF</color>
+    <color name="etiqueta_oscura">#CC000000</color>
+</resources>

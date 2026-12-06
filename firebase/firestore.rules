@@ -1,0 +1,24 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Reportes de afluencia: la app solo crea documentos con 3 campos validos.
+    match /afluencia_reportes/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['estacion', 'nivel', 'timestamp'])
+                    && request.resource.data.estacion is string
+                    && request.resource.data.estacion.size() > 0
+                    && request.resource.data.estacion.size() <= 60
+                    && request.resource.data.nivel is string
+                    && request.resource.data.nivel.size() > 0
+                    && request.resource.data.nivel.size() <= 20
+                    && request.resource.data.timestamp is int;
+      // Reintentos idempotentes: se permite reescribir el mismo documento sin cambios.
+      allow update: if request.resource.data == resource.data;
+      allow read, delete: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

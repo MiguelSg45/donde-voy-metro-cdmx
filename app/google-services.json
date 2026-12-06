@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730342032519",
+    "project_id": "metrocdmx-qualitytest",
+    "storage_bucket": "metrocdmx-qualitytest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730342032519:android:6f17bb2367c9ff4b98e422",
+        "android_client_info": {
+          "package_name": "com.example.prueba"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRhydBARyP-KbbEulm2FVY9vnp8OLStGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

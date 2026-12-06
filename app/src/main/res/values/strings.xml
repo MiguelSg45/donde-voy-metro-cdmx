@@ -1,0 +1,45 @@
+<resources>
+    <string name="app_name">¿A dónde voy?</string>
+
+    <!-- Splash -->
+    <string name="splash_subtitulo">Metro CDMX</string>
+    <string name="splash_cargando">Cargando mapa…</string>
+
+    <!-- Menú principal -->
+    <string name="main_titulo">¿A dónde voy?</string>
+    <string name="main_subtitulo">Elige la versión de la app</string>
+    <string name="main_continuar">Continuar con la última versión (%1$s)</string>
+    <string name="main_mvc">Versión MVC</string>
+    <string name="main_mvp">Versión MVP</string>
+    <string name="main_mvvm">Versión MVVM</string>
+
+    <!-- Mapa -->
+    <string name="volver">← Volver</string>
+    <string name="cd_cambiar_version">Versión actual. Toca para cambiar de versión</string>
+    <string name="cd_mapa">Mapa del Metro de la Ciudad de México con sus líneas y estaciones</string>
+    <string name="atribucion_mapa">© OpenStreetMap contributors, © CARTO</string>
+
+    <string name="btn_cercana">🚇 Cercana</string>
+    <string name="btn_ruta">🗺️ Ruta</string>
+    <string name="btn_ubicacion">📍 Ubicación</string>
+    <string name="btn_reportar">📢 Reportar</string>
+    <string name="btn_info">ℹ️ Info</string>
+    <string name="btn_lugares">🏪 Lugares</string>
+
+    <string name="cd_btn_cercana">Mostrar la estación más cercana</string>
+    <string name="cd_btn_ruta">Calcular una ruta entre dos estaciones</string>
+    <string name="cd_btn_ubicacion">Centrar el mapa en mi ubicación</string>
+    <string name="cd_btn_reportar">Reportar la afluencia de una estación</string>
+    <string name="cd_btn_info">Ver horarios y tarifa</string>
+    <string name="cd_btn_lugares">Buscar lugares cercanos</string>
+
+    <!-- Permisos -->
+    <string name="permiso_ubicacion_titulo">Ubicación desactivada</string>
+    <string name="permiso_ubicacion_mensaje">Sin acceso a tu ubicación no puedo mostrar la estación más cercana ni los lugares a tu alrededor. Puedes activarla en los ajustes de la app.</string>
+    <string name="permiso_ir_ajustes">Abrir ajustes</string>
+    <string name="permiso_ahora_no">Ahora no</string>
+
+    <!-- Notificaciones -->
+    <string name="canal_nombre">Alertas del Metro CDMX</string>
+    <string name="canal_descripcion">Notificaciones sobre rutas calculadas y reportes de afluencia</string>
+</resources>
